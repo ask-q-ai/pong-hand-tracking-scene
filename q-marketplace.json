@@ -1,0 +1,16 @@
+{
+  "version": "1",
+  "kind": "visman",
+  "id": "pong-hand-tracking-scene",
+  "name": "Pong Hand Tracking Scene",
+  "description": "Standalone pong hand tracking scene package for the VisMan marketplace migration batch.",
+  "entry": "scene.yaml",
+  "tags": [
+    "pong",
+    "tracking",
+    "scene"
+  ],
+  "sources": [
+    "scene.yaml"
+  ]
+}
